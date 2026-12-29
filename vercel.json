@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "builds": [
+    { "src": "api/webhook.py", "use": "@vercel/python" },
+    { "src": "api/cleanup.py", "use": "@vercel/python" }
+  ],
+  "routes": [
+    { "src": "/webhook", "dest": "api/webhook.py" },
+    { "src": "/cleanup", "dest": "api/cleanup.py" }
+  ],
+  "crons": [
+    { "path": "/cleanup", "schedule": "*/5 * * * *" }
+  ]
+}
