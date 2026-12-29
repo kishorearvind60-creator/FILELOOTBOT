@@ -9,6 +9,6 @@
     { "src": "/cleanup", "dest": "api/cleanup.py" }
   ],
   "crons": [
-    { "path": "/cleanup", "schedule": "*/5 * * * *" }
+    { "path": "/cleanup", "schedule": "0 0 * * *" }
   ]
 }
